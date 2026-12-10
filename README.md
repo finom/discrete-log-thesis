@@ -22,43 +22,43 @@ Diffie-Hellman key exchange, which HTTPS and SSH use in one form or another, sta
 
 ![A secret number x turns into a public number h in a hundredth of a second. Going back from h to x is the discrete logarithm problem.](images/one-way.svg)
 
-Diffie-Hellman key exchange, ElGamal and DSA all rest on one calculation. You pick a secret number `x` and publish `h`:
+Diffie-Hellman key exchange, ElGamal and DSA all rest on one calculation. You pick a secret number $x$ and publish $h$:
 
-```
-h = g^x mod p
-```
+$$
+h = g^x \bmod p
+$$
 
-Everyone sees `h`, the number `g` and the prime `p`. Computing `h` takes a hundredth of a second. Going back from `h` to `x` is called the discrete logarithm problem. With a well-chosen prime of 617 digits (2048 bits), no known method comes close. So the usual advice is to take a big prime.
+Everyone sees $h$, the number $g$ and the prime $p$. Computing $h$ takes a hundredth of a second. Going back from $h$ to $x$ is called the discrete logarithm problem. With a well-chosen prime of 617 digits (2048 bits), no known method comes close. So the usual advice is to take a big prime.
 
 ### What makes a big prime weak
 
 ![Two 679-digit primes. For the safe one, p - 1 is 2 times one huge prime. For the weak one, p - 1 is 123 small primes multiplied.](images/two-primes.svg)
 
-Take `p - 1` and split it into prime factors. If one of the factors is huge, the key is safe. If all of them are small, the key falls to an attack from 1978, the Silver-Pohlig-Hellman algorithm.
+Take $p - 1$ and split it into prime factors. If one of the factors is huge, the key is safe. If all of them are small, the key falls to an attack from 1978, the Silver-Pohlig-Hellman algorithm.
 
-The attack cuts the one big problem into many small ones, one for each prime factor of `p - 1`. It solves each small problem with Shanks's baby-step giant-step method and joins the answers with the Chinese remainder theorem. How hard the work is depends on the largest prime factor of `p - 1`. The length of `p` only adds routine arithmetic.
+The attack cuts the one big problem into many small ones, one for each prime factor of $p - 1$. It solves each small problem with Shanks's baby-step giant-step method and joins the answers with the Chinese remainder theorem. How hard the work is depends on the largest prime factor of $p - 1$. The length of $p$ only adds routine arithmetic.
 
 ### Nothing small is in the key
 
-It is easy to read this as "the weak key is made of small numbers". It is not. The prime `p` is huge, and it is a real prime. The small primes sit one step away, inside `p - 1`.
+It is easy to read this as "the weak key is made of small numbers". It is not. The prime $p$ is huge, and it is a real prime. The small primes sit one step away, inside $p - 1$.
 
-A tiny example: 1,021 is a prime, and 1,020 = 2 × 2 × 3 × 5 × 17. The weak 679-digit prime is the same thing at full size.
+A tiny example: 1,021 is a prime, and $1{,}020 = 2 \times 2 \times 3 \times 5 \times 17$. The weak 679-digit prime is the same thing at full size.
 
-So the two primes in the picture look the same from outside: 679 digits, no visible pattern. To tell them apart you have to factor `p - 1`. A big prime is not enough. It has to be the right big prime.
+So the two primes in the picture look the same from outside: 679 digits, no visible pattern. To tell them apart you have to factor $p - 1$. A big prime is not enough. It has to be the right big prime.
 
-The thesis ends with the rule for choosing one. A strong prime is a prime `p` for which:
+The thesis ends with the rule for choosing one. A strong prime is a prime $p$ for which:
 
-- `p - 1` has a large prime factor `r`;
-- `r - 1` has a large prime factor too;
-- `p + 1` has a large prime factor.
+- $p - 1$ has a large prime factor $r$;
+- $r - 1$ has a large prime factor too;
+- $p + 1$ has a large prime factor.
 
-RSA has the same hole. If `p - 1` of one of its secret primes is made of small primes, the key can be split with Pollard's p - 1 method, published in 1974. That result is well known and is not part of this thesis. The lesson is the same for both: pick the right big prime.
+RSA has the same hole. If $p - 1$ of one of its secret primes is made of small primes, the key can be split with Pollard's $p - 1$ method, published in 1974. That result is well known and is not part of this thesis. The lesson is the same for both: pick the right big prime.
 
 ### How long the attack takes
 
 ![Chart: time to break a badly chosen prime, from 0.007 seconds at 100 digits to 79 minutes at 20,000 digits](images/time-by-size.svg)
 
-For every size I built new weak primes, each with no factor of `p - 1` above one million, and timed the attack on one core of an Apple M4 Pro laptop.
+For every size I built new weak primes, each with no factor of $p - 1$ above one million, and timed the attack on one core of an Apple M4 Pro laptop.
 
 | Size of the prime | In bits | Time to break it |
 |---|---|---|
@@ -73,7 +73,7 @@ For every size I built new weak primes, each with no factor of `p - 1` above one
 
 A prime twice as long takes about six times as long to break.
 
-A well-chosen prime is another story. The 240-digit record cost about 3,200 core-years. Scaled up from that record, 679 digits would need about 4 million lives of the universe on one core, and 20,000 digits about 10^116 lives. The universe has about 10^80 atoms. These are rough estimates for the best attack known today, the number field sieve; the formula is in `bench/draw.mjs`.
+A well-chosen prime is another story. The 240-digit record cost about 3,200 core-years. Scaled up from that record, 679 digits would need about 4 million lives of the universe on one core, and 20,000 digits about $10^{116}$ lives. The universe has about $10^{80}$ atoms. These are rough estimates for the best attack known today, the number field sieve; the formula is in `bench/draw.mjs`.
 
 ## Check the numbers yourself
 
@@ -81,26 +81,28 @@ You need Node.js 20 or newer and nothing else.
 
 ### The 679-digit case
 
-A 679-digit case, with every number written out, is stored in `examples/679-digits.json`. The problem is to find `x` in
+A 679-digit case, with every number written out, is stored in `examples/679-digits.json`. The problem is to find $x$ in
 
-```
-5^x ≡ 620365097463798364791557493107...658187915150917056957508848632
-      (mod 661855212120863385429480783866...168085607426904375350379912767)
-```
+$$
+\begin{aligned}
+& 5^x \equiv 620365097463798364791557493107\ldots658187915150917056957508848632 \\
+& \qquad\ \ (\mathrm{mod}\ 661855212120863385429480783866\ldots168085607426904375350379912767)
+\end{aligned}
+$$
 
-Each of the three numbers has 679 digits. No computer can try every `x` below a number that size. The attack finds it in 0.6 seconds:
+Each of the three numbers has 679 digits. No computer can try every $x$ below a number that size. The attack finds it in 0.6 seconds:
 
-```
-x = 282871970326354751853791639155...500679948423795327059344024872
-```
+$$
+x = 282871970326354751853791639155\ldots500679948423795327059344024872
+$$
 
-It can, because `p - 1` splits into small primes only: 123 different ones, the largest 994657.
+It can, because $p - 1$ splits into small primes only: 123 different ones, the largest 994657.
 
 ```bash
 node src/verify.mjs
 ```
 
-The script tests that `p` is prime, that the factors multiply to `p - 1`, and that `5^x` gives the number above. Then it solves the problem again without being told `x`:
+The script tests that $p$ is prime, that the factors multiply to $p - 1$, and that $5^x$ gives the number above. Then it solves the problem again without being told $x$:
 
 ```
 679-digits.json: A 679-digit modulus, the size reached in the thesis. ...
@@ -116,7 +118,7 @@ The 679-digit number from 2011 was too long to print in the thesis, so the store
 
 ### The 20,000-digit case
 
-The prime from the first picture is stored in `bench/record-20000-digits.json`, with the 3,531 prime factors of `p - 1`, the problem and its answer.
+The prime from the first picture is stored in `bench/record-20000-digits.json`, with the 3,531 prime factors of $p - 1$, the problem and its answer.
 
 ```bash
 node bench/check-record.mjs
@@ -133,7 +135,7 @@ record-20000-digits.json
 All checks passed.
 ```
 
-Add `--full` to prove that `p` is prime and to solve the problem again from `g`, `h` and `p` alone. That takes about an hour and a half:
+Add `--full` to prove that $p$ is prime and to solve the problem again from $g$, $h$ and $p$ alone. That takes about an hour and a half:
 
 ```
 record-20000-digits.json
@@ -149,22 +151,24 @@ All checks passed.
 
 One smaller case from 2011 is printed in full, on pages 25 to 27 of the thesis. Its modulus is a 73-digit prime:
 
-```
-3^x ≡ 1433378010458190465602745884245248344032085518428086085976027599151416982
-      (mod 2189379312406331587245901275183553411367159631558274273216248037755525377)
-```
+$$
+\begin{aligned}
+& 3^x \equiv 1433378010458190465602745884245248344032085518428086085976027599151416982 \\
+& \qquad\ \ (\mathrm{mod}\ 2189379312406331587245901275183553411367159631558274273216248037755525377)
+\end{aligned}
+$$
 
 The 2011 program found the answer in under 20 seconds:
 
-```
+$$
 x = 573846483929374673287463892746380350282618057362893642719
-```
+$$
 
-Here too `p - 1` has small factors only:
+Here too $p - 1$ has small factors only:
 
-```
-p - 1 = 2^8 · 18013^5 · 22063^3 · 26993^2 · 27011^3 · 30809^3
-```
+$$
+p - 1 = 2^8 \cdot 18013^5 \cdot 22063^3 \cdot 26993^2 \cdot 27011^3 \cdot 30809^3
+$$
 
 The screen of the 2011 program with these numbers, as it is printed in the thesis:
 
@@ -194,7 +198,7 @@ Pohlig and Hellman published the algorithm in 1978. What I added is the demonstr
 node src/demo.mjs
 ```
 
-The script builds a new 679-digit prime, picks a secret `x` and recovers it. A run on an Apple M4 Pro (the long numbers are cut here):
+The script builds a new 679-digit prime, picks a secret $x$ and recovers it. A run on an Apple M4 Pro (the long numbers are cut here):
 
 ```
 Prime p with 679 decimal digits (2254 bits), built in 0.28 s
