@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<style type="text/css">@import url(style/main.css);</style>
+<script type="text/javascript" src="js/jquery-1.5.1.js"></script>
+<script type="text/javascript" src="js/init.js"></script>
+<script type="text/javascript" src="js/BigInt.js"></script>
+<script type="text/javascript" src="js/helperslib.js"></script>
+<script type="text/javascript" src="js/ecc.lib.js"></script>
+<script type="text/javascript" src="js/shanks.ecc.main.worker.js"></script>
+</head>
+<body>
+<div id="root">
+<div class="bigPrime calcBlock">
+<h2>Поиск большого простого</h2>
+<button class="go">Начать поиск</button>
+<div class="result">&mdash;</div>
+</div>
+
+<div class="factorized calcBlock">
+<h2>Разложение p-1</h2>
+<div class="result">&mdash;</div>
+</div>
+
+<div class="primitive calcBlock">
+<h2>Примитивный элемент</h2>
+<div class="result">&mdash;</div>
+</div>
+
+<div class="powmod calcBlock">
+<h2>Возведение в степень по модулю</h2>
+<input type="text">
+<button class="go">Ввозвести полуенное число в степень</button>
+<div class="result">&mdash;</div>
+</div>
+
+<div class="sph calcBlock">
+<h2>Алгоритм СПХ</h2>
+<button class="go">Решить задачу дискретного логарифмирования</button>
+<div class="result">
+&mdash;
+</div>
+</div>
+</div>
+</body>

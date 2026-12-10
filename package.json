@@ -1,0 +1,17 @@
+{
+  "name": "discrete-log-thesis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Master's thesis in cryptology (2011): the discrete logarithm problem, and why some large primes make weak keys.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Andrey Gubanov",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node src/demo.mjs",
+    "verify": "node src/verify.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "machine": "Apple M4 Pro",
+  "node": "v24.21.0",
+  "date": "2026-12-09",
+  "runs": [
+    {
+      "digits": 100,
+      "bits": 329,
+      "primeFactors": 19,
+      "largestFactor": 952349,
+      "candidatesTested": 1,
+      "primeSeconds": 0.023,
+      "generatorSeconds": 0.002,
+      "solveSeconds": 0.007
+    },
+    {
+      "digits": 100,
+      "bits": 331,
+      "primeFactors": 19,
+      "largestFactor": 991427,
+      "candidatesTested": 40,
+      "primeSeconds": 0.045,
+      "generatorSeconds": 0.001,
+      "solveSeconds": 0.007
+    },
+    {
+      "digits": 100,
+      "bits": 332,
+      "primeFactors": 19,
+      "largestFactor": 908597,
+      "candidatesTested": 5,
+      "primeSeconds": 0.023,
+      "generatorSeconds": 0.001,
+      "solveSeconds": 0.007
+    },
+    {
+      "digits": 100,
+      "bits": 332,
+      "primeFactors": 19,
+      "largestFactor": 992923,
+      "candidatesTested": 8,
+      "primeSeconds": 0.021,
+      "generatorSeconds": 0.001,
+      "solveSeconds": 0.008
+    },
+    {
+      "digits": 100,
+      "bits": 332,
+      "primeFactors": 19,
+      "largestFactor": 982967,
+      "candidatesTested": 11,
+      "primeSeconds": 0.025,
+      "generatorSeconds": 0.001,
+      "solveSeconds": 0.007
+    },
+    {
+      "digits": 200,
+      "bits": 664,
+      "primeFactors": 37,
+      "largestFactor": 939181,
+      "candidatesTested": 34,
+      "primeSeconds": 0.044,
+      "generatorSeconds": 0.004,
+      "solveSeconds": 0.027
+    },
+    {
+      "digits": 200,
+      "bits": 662,
+      "primeFactors": 37,
+      "largestFactor": 991741,
+      "candidatesTested": 2,
+      "primeSeconds": 0.023,
+      "generatorSeconds": 0.009,
+      "solveSeconds": 0.027
+    },
+    {
+      "digits": 200,
+      "bits": 664,
+      "primeFactors": 37,
+      "largestFactor": 956801,
+      "candidatesTested": 17,
+      "primeSeconds": 0.056,
+      "generatorSeconds": 0.005,
+      "solveSeconds": 0.026
+    },
+    {
+      "digits": 200,
+      "bits": 664,
+      "primeFactors": 37,
+      "largestFactor": 959887,
+      "candidatesTested": 7,
+      "primeSeconds": 0.031,
+      "generatorSeconds": 0.003,
+      "solveSeconds": 0.029
+    },
+    {
+      "digits": 200,
+      "bits": 665,
+      "primeFactors": 38,
+      "largestFactor": 972493,
+      "candidatesTested": 8,
+      "primeSeconds": 0.028,
+      "generatorSeconds": 0.005,
+      "solveSeconds": 0.028
+    },
+    {
+      "digits": 300,
+      "bits": 995,
+      "primeFactors": 55,
+      "largestFactor": 992891,
+      "candidatesTested": 29,
+      "primeSeconds": 0.051,
+      "generatorSeconds": 0.01,
+      "solveSeconds": 0.07
+    },
+    {
+      "digits": 300,
+      "bits": 997,
+      "primeFactors": 56,
+      "largestFactor": 996173,
+      "candidatesTested": 35,
+      "primeSeconds": 0.049,
+      "generatorSeconds": 0.014,
+      "solveSeconds": 0.075
+    },
+    {
+      "digits": 300,
+      "bits": 997,
+      "primeFactors": 55,
+      "largestFactor": 974147,
+      "candidatesTested": 98,
+      "primeSeconds": 0.088,
+      "generatorSeconds": 0.009,
+      "solveSeconds": 0.079
+    },
+    {
+      "digits": 300,
+      "bits": 995,
+      "primeFactors": 55,
+      "largestFactor": 976411,
+      "candidatesTested": 1,
+      "primeSeconds": 0.024,
+      "generatorSeconds": 0.01,
+      "solveSeconds": 0.071
+    },
+    {
+      "digits": 300,
+      "bits": 996,
+      "primeFactors": 56,
+      "largestFactor": 998969,
+      "candidatesTested": 44,
+      "primeSeconds": 0.054,
+      "generatorSeconds": 0.01,
+      "solveSeconds": 0.066
+    },
+    {
+      "digits": 500,
+      "bits": 1659,
+      "primeFactors": 92,
+      "largestFactor": 978011,
+      "candidatesTested": 34,
+      "primeSeconds": 0.065,
+      "generatorSeconds": 0.05,
+      "solveSeconds": 0.241
+    },
+    {
+      "digits": 500,
+      "bits": 1659,
+      "primeFactors": 91,
+      "largestFactor": 999521,
+      "candidatesTested": 10,
+      "primeSeconds": 0.053,
+      "generatorSeconds": 0.035,
+      "solveSeconds": 0.241
+    },
+    {
+      "digits": 500,
+      "bits": 1660,
+      "primeFactors": 92,
+      "largestFactor": 992513,
+      "candidatesTested": 14,
+      "primeSeconds": 0.054,
+      "generatorSeconds": 0.052,
+      "solveSeconds": 0.259
+    },
+    {
+      "digits": 500,
+      "bits": 1661,
+      "primeFactors": 92,
+      "largestFactor": 994337,
+      "candidatesTested": 43,
+      "primeSeconds": 0.076,
+      "generatorSeconds": 0.08,
+      "solveSeconds": 0.249
+    },
+    {
+      "digits": 500,
+      "bits": 1661,
+      "primeFactors": 92,
+      "largestFactor": 979031,
+      "candidatesTested": 102,
+      "primeSeconds": 0.111,
+      "generatorSeconds": 0.052,
+      "solveSeconds": 0.26
+    },
+    {
+      "digits": 679,
+      "bits": 2253,
+      "primeFactors": 123,
+      "largestFactor": 995381,
+      "candidatesTested": 47,
+      "primeSeconds": 0.13,
+      "generatorSeconds": 0.124,
+      "solveSeconds": 0.617
+    },
+    {
+      "digits": 679,
+      "bits": 2256,
+      "primeFactors": 125,
+      "largestFactor": 995791,
+      "candidatesTested": 86,
+      "primeSeconds": 0.183,
+      "generatorSeconds": 0.092,
+      "solveSeconds": 0.606
+    },
+    {
+      "digits": 679,
+      "bits": 2256,
+      "primeFactors": 122,
+      "largestFactor": 998623,
+      "candidatesTested": 191,
+      "primeSeconds": 0.32,
+      "generatorSeconds": 0.09,
+      "solveSeconds": 0.605
+    },
+    {
+      "digits": 679,
+      "bits": 2256,
+      "primeFactors": 124,
+      "largestFactor": 982151,
+      "candidatesTested": 41,
+      "primeSeconds": 0.137,
+      "generatorSeconds": 0.123,
+      "solveSeconds": 0.588
+    },
+    {
+      "digits": 679,
+      "bits": 2253,
+      "primeFactors": 123,
+      "largestFactor": 999359,
+      "candidatesTested": 104,
+      "primeSeconds": 0.248,
+      "generatorSeconds": 0.094,
+      "solveSeconds": 0.623
+    },
+    {
+      "digits": 1000,
+      "bits": 3321,
+      "primeFactors": 182,
+      "largestFactor": 990239,
+      "candidatesTested": 42,
+      "primeSeconds": 0.324,
+      "generatorSeconds": 0.304,
+      "solveSeconds": 1.712
+    },
+    {
+      "digits": 1000,
+      "bits": 3321,
+      "primeFactors": 185,
+      "largestFactor": 988909,
+      "candidatesTested": 17,
+      "primeSeconds": 0.22,
+      "generatorSeconds": 0.402,
+      "solveSeconds": 1.753
+    },
+    {
+      "digits": 1000,
+      "bits": 3321,
+      "primeFactors": 181,
+      "largestFactor": 995119,
+      "candidatesTested": 179,
+      "primeSeconds": 0.803,
+      "generatorSeconds": 0.379,
+      "solveSeconds": 1.76
+    },
+    {
+      "digits": 1000,
+      "bits": 3320,
+      "primeFactors": 182,
+      "largestFactor": 986749,
+      "candidatesTested": 283,
+      "primeSeconds": 1.201,
+      "generatorSeconds": 0.284,
+      "solveSeconds": 1.755
+    },
+    {
+      "digits": 1000,
+      "bits": 3320,
+      "primeFactors": 183,
+      "largestFactor": 996539,
+      "candidatesTested": 23,
+      "primeSeconds": 0.225,
+      "generatorSeconds": 0.378,
+      "solveSeconds": 1.751
+    },
+    {
+      "digits": 1500,
+      "bits": 4983,
+      "primeFactors": 270,
+      "largestFactor": 999377,
+      "candidatesTested": 73,
+      "primeSeconds": 1.008,
+      "generatorSeconds": 0.713,
+      "solveSeconds": 4.51
+    },
+    {
+      "digits": 1500,
+      "bits": 4983,
+      "primeFactors": 271,
+      "largestFactor": 993827,
+      "candidatesTested": 75,
+      "primeSeconds": 1.047,
+      "generatorSeconds": 0.689,
+      "solveSeconds": 4.342
+    },
+    {
+      "digits": 1500,
+      "bits": 4983,
+      "primeFactors": 274,
+      "largestFactor": 998161,
+      "candidatesTested": 476,
+      "primeSeconds": 4.478,
+      "generatorSeconds": 0.974,
+      "solveSeconds": 4.466
+    },
+    {
+      "digits": 2000,
+      "bits": 6644,
+      "primeFactors": 366,
+      "largestFactor": 998213,
+      "candidatesTested": 272,
+      "primeSeconds": 10.715,
+      "generatorSeconds": 2.187,
+      "solveSeconds": 10.037
+    },
+    {
+      "digits": 2000,
+      "bits": 6642,
+      "primeFactors": 359,
+      "largestFactor": 992359,
+      "candidatesTested": 47,
+      "primeSeconds": 3.615,
+      "generatorSeconds": 2.123,
+      "solveSeconds": 9.709
+    },
+    {
+      "digits": 2000,
+      "bits": 6644,
+      "primeFactors": 363,
+      "largestFactor": 999667,
+      "candidatesTested": 100,
+      "primeSeconds": 5.841,
+      "generatorSeconds": 1.685,
+      "solveSeconds": 10.149
+    },
+    {
+      "digits": 3000,
+      "bits": 9964,
+      "primeFactors": 545,
+      "largestFactor": 996329,
+      "candidatesTested": 521,
+      "primeSeconds": 30.977,
+      "generatorSeconds": 8.316,
+      "solveSeconds": 26.996
+    },
+    {
+      "digits": 3000,
+      "bits": 9965,
+      "primeFactors": 546,
+      "largestFactor": 998201,
+      "candidatesTested": 132,
+      "primeSeconds": 9.748,
+      "generatorSeconds": 4.391,
+      "solveSeconds": 26.869
+    },
+    {
+      "digits": 3000,
+      "bits": 9966,
+      "primeFactors": 545,
+      "largestFactor": 999101,
+      "candidatesTested": 100,
+      "primeSeconds": 8.186,
+      "generatorSeconds": 4.33,
+      "solveSeconds": 27.554
+    },
+    {
+      "digits": 5000,
+      "bits": 16610,
+      "primeFactors": 904,
+      "largestFactor": 998941,
+      "candidatesTested": 23,
+      "primeSeconds": 11.64,
+      "generatorSeconds": 20.106,
+      "solveSeconds": 118.285
+    },
+    {
+      "digits": 5000,
+      "bits": 16610,
+      "primeFactors": 892,
+      "largestFactor": 999769,
+      "candidatesTested": 729,
+      "primeSeconds": 149.413,
+      "generatorSeconds": 16.479,
+      "solveSeconds": 104.202
+    },
+    {
+      "digits": 5000,
+      "bits": 16610,
+      "primeFactors": 894,
+      "largestFactor": 998197,
+      "candidatesTested": 369,
+      "primeSeconds": 72.743,
+      "generatorSeconds": 16.707,
+      "solveSeconds": 114.932
+    },
+    {
+      "digits": 7500,
+      "bits": 24915,
+      "primeFactors": 1350,
+      "largestFactor": 998069,
+      "candidatesTested": 873,
+      "primeSeconds": 459.095,
+      "generatorSeconds": 58.512,
+      "solveSeconds": 364.987
+    },
+    {
+      "digits": 7500,
+      "bits": 24913,
+      "primeFactors": 1348,
+      "largestFactor": 999623,
+      "candidatesTested": 397,
+      "primeSeconds": 230.591,
+      "generatorSeconds": 61.114,
+      "solveSeconds": 343.979
+    },
+    {
+      "digits": 10000,
+      "bits": 33219,
+      "primeFactors": 1799,
+      "largestFactor": 999727,
+      "candidatesTested": 65,
+      "primeSeconds": 98.313,
+      "generatorSeconds": 103.656,
+      "solveSeconds": 683.997
+    },
+    {
+      "digits": 10000,
+      "bits": 33220,
+      "primeFactors": 1792,
+      "largestFactor": 998161,
+      "candidatesTested": 1042,
+      "primeSeconds": 1000.396,
+      "generatorSeconds": 201.127,
+      "solveSeconds": 686.239
+    },
+    {
+      "digits": 15000,
+      "bits": 49826,
+      "primeFactors": 2672,
+      "largestFactor": 999773,
+      "candidatesTested": 1286,
+      "primeSeconds": 3565.268,
+      "generatorSeconds": 547.797,
+      "solveSeconds": 2172.743
+    },
+    {
+      "digits": 20000,
+      "bits": 66437,
+      "primeFactors": 3531,
+      "largestFactor": 999541,
+      "candidatesTested": 941,
+      "primeSeconds": 5231.084,
+      "generatorSeconds": 800.521,
+      "solveSeconds": 4760.71
+    }
+  ]
+}
