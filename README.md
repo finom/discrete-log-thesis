@@ -44,9 +44,9 @@ It is easy to read this as "the weak key is made of small numbers". It is not. T
 
 A tiny example: 1,021 is a prime, and $1{,}020 = 2 \times 2 \times 3 \times 5 \times 17$. The weak 679-digit prime is the same thing at full size.
 
-So the two primes in the picture look the same from outside: 679 digits, no visible pattern. To tell them apart you have to factor $p - 1$. A big prime is not enough. It has to be the right big prime.
+So the two primes in the picture look the same from outside: 679 digits, no visible pattern. To tell them apart you have to factor $p - 1$.
 
-The thesis ends with the rule for choosing one. A strong prime is a prime $p$ for which:
+The thesis ends with the rule for choosing a prime. A strong prime is a prime $p$ for which:
 
 - $p - 1$ has a large prime factor $r$;
 - $r - 1$ has a large prime factor too;
@@ -73,7 +73,7 @@ For every size I built new weak primes, each with no factor of $p - 1$ above one
 
 A prime twice as long takes about six times as long to break.
 
-A well-chosen prime is another story. The 240-digit record cost about 3,200 core-years. Scaled up from that record, 679 digits would need about 4 million lives of the universe on one core, and 20,000 digits about $10^{116}$ lives. The universe has about $10^{80}$ atoms. These are rough estimates for the best attack known today, the number field sieve; the formula is in `bench/draw.mjs`.
+A well-chosen prime is far harder to break. The 240-digit record cost about 3,200 core-years. Scaled up from that record, 679 digits would need about 4 million lives of the universe on one core, and 20,000 digits about $10^{116}$ lives. The universe has about $10^{80}$ atoms. These are rough estimates for the best attack known today, the number field sieve; the formula is in `bench/draw.mjs`.
 
 ## Check the numbers yourself
 
